@@ -61,8 +61,3 @@ Cuento con experiencia como **Technical Support Engineer** (*TELUS Digital / mon
 - **Certificaciones:** Administrador de Base de Datos · Curador de Datos *(Fundación Carlos Slim)*
 - **Idiomas:** Español (Nativo) · Inglés (Profesional)
 
-
-### Certificaciones e Idiomas
-
-- **Certificaciones:** Administrador de Base de Datos · Curador de Datos *(Fundación Carlos Slim)*
-- **Idiomas:** Español (Nativo) · Inglés (Profesional)
