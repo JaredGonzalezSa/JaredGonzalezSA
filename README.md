@@ -1,6 +1,6 @@
 # Hola, soy Jared González
 
-Estudiante de **Ingeniería en Ciencias y Sistemas** en la Universidad de San Carlos de Guatemala (USAC), enfocado en desarrollo de software, bases de datos SQL y modelado de bases de datos.
+Estudiante de **Ingeniería en Ciencias y Sistemas** en la Universidad de San Carlos de Guatemala (USAC), enfocado en desarrollo de software, bases de datos SQL, análisis de datos y modelado.
 
 Cuento con experiencia como **Technical Support Engineer** (*TELUS Digital / monday.com*) resolviendo incidencias en APIs REST/GraphQL, webhooks y consultas SQL, así como **Desarrollador Web Voluntario**.
 
