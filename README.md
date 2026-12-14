@@ -1,8 +1,8 @@
 # Hola, soy Jared González
 
-Estudiante de **Ingeniería en Ciencias y Sistemas** en la Universidad de San Carlos de Guatemala (USAC), enfocado en desarrollo de software, infraestructura con contenedores, sistemas IoT y diagnóstico técnico de plataformas.
+Estudiante de **Ingeniería en Ciencias y Sistemas** en la Universidad de San Carlos de Guatemala (USAC), enfocado en desarrollo de software, bases de datos SQL y modelado de bases de datos.
 
-Cuento con experiencia como **Technical Support Engineer** (*TELUS Digital / monday.com*) resolviendo incidencias en APIs REST/GraphQL, webhooks y consultas SQL, así como **Desarrollador Web Voluntario** en *AGICE* implementando módulos en JavaScript, optimización web y análisis SEO.
+Cuento con experiencia como **Technical Support Engineer** (*TELUS Digital / monday.com*) resolviendo incidencias en APIs REST/GraphQL, webhooks y consultas SQL, así como **Desarrollador Web Voluntario**.
 
 <p align="left">
   <a href="mailto:jaredgonzalez1891@gmail.com">
